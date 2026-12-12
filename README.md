@@ -1,58 +1,36 @@
-## Hi, I'm Kartik 👋
+<h2 align="center">Hi, I'm Kartik 👋</h2>
+<p align="center"><b>I build AI products that don't just talk. They get things done.</b><br>
+Senior Member of Technical Staff at Salesforce · AI agents · systems at scale</p>
 
-I'm a software engineer who builds technical products end to end, from the first idea to something real people use every day.
+<p align="center">
+  <a href="https://kartik-gupta.vercel.app/"><img src="https://img.shields.io/badge/Website-kartik--gupta.vercel.app-0d6b38?style=for-the-badge" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/kgupta31"><img src="https://img.shields.io/badge/LinkedIn-kgupta31-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-I work as a **Senior Member of Technical Staff at Salesforce**, where I've spent the last several years building AI and platform products that run at very large scale. I enjoy the whole journey: understanding the problem, designing the system, writing the code, and making sure it stays fast and reliable once it's live.
+---
 
-### What I'm good at
+🤖 **AI agents that act:** with guardrails, human approval and undo  
+⚡ **Built for scale:** platforms serving millions of users  
+🛠️ **Full product, end to end:** idea → design → code → production  
+💡 **Simple tools for real people:** software anyone can use
 
-- **AI products that take real action.** Agents and assistants that do the work, not just suggest it, with guardrails, human approval where it matters, and undo.
-- **Systems at scale.** Platforms serving millions of users, with low latency, strong observability and safe rollouts.
-- **Building the full product.** Backend, data, frontend, mobile, and the infrastructure underneath, often on my own.
-- **Turning messy problems into simple tools.** Software that works for people who aren't "tech people".
+### 🧰 Toolbox
 
-### What I care about
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,java,react,nextjs,nodejs,fastapi,graphql,postgres,kafka,aws,kubernetes,terraform,tailwind,vercel&perline=15" alt="Python, TypeScript, Java, React, Next.js, Node.js, FastAPI, GraphQL, Postgres, Kafka, AWS, Kubernetes, Terraform, Tailwind, Vercel">
+</p>
 
-- Trustworthy AI: products people can rely on, not just demos
-- Small details that make software feel easy
-- Shipping fast, with good tests behind it
-- Using technology to help small businesses grow
+**AI:** LLMs · Agents & tool calling · RAG · MCP · Evals & guardrails · LangChain · Bedrock · Claude Code
 
-### Toolbox
+### 🏅 Certified
 
-**AI & agents**  
-LLMs · AI agents & tool calling · RAG · Prompt engineering · AI evaluation & guardrails · Model Context Protocol (MCP) · Claude Code · Subagents & Agent Skills · LangChain · Amazon Bedrock · OpenSearch · Gemini · Ollama · Machine learning & neural networks
+[![Anthropic](https://img.shields.io/badge/Anthropic-AI_Fluency_for_Builders-d97757?style=flat-square)](https://verify.skilljar.com/c/i5e2vf38kgap)
+[![Anthropic](https://img.shields.io/badge/Anthropic-Model_Context_Protocol-d97757?style=flat-square)](https://verify.skilljar.com/c/cmbvbrvykfpg)
+[![Anthropic](https://img.shields.io/badge/Anthropic-Subagents-d97757?style=flat-square)](https://verify.skilljar.com/c/5vg4bmn6tgzi)
+[![Anthropic](https://img.shields.io/badge/Anthropic-Agent_Skills-d97757?style=flat-square)](https://verify.skilljar.com/c/5pf2esfre5x5)
+[![Anthropic](https://img.shields.io/badge/Anthropic-Claude_Code_in_Action-d97757?style=flat-square)](https://verify.skilljar.com/c/32edzgdxwz7v)
+[![MIT](https://img.shields.io/badge/MIT-LaunchX_Entrepreneurship-a31f34?style=flat-square)](https://courses.edx.org/certificates/df76a185e0bd41acbefa38cb70efbef2)
 
-**Backend & data**  
-Python · FastAPI · Java · Node.js · GraphQL · REST APIs · Postgres · SQLite · Kafka · Snowflake · Spark / Hadoop · Background jobs & queues
+### 🎓 Along the way
 
-**Frontend & mobile**  
-TypeScript · React · Next.js · Tailwind CSS · Progressive Web Apps · Android
-
-**Cloud & engineering practice**  
-AWS (Lambda, S3, DynamoDB, CodePipeline) · Kubernetes · Terraform · Vercel · Feature flags (LaunchDarkly) · Observability (New Relic) · CI/CD · Automated testing · Security & multi-tenant design
-
-### Certifications
-
-**AI**
-- [AI Fluency for Builders](https://verify.skilljar.com/c/i5e2vf38kgap): CodePath.org × Anthropic, 2026
-- [Introduction to Model Context Protocol](https://verify.skilljar.com/c/cmbvbrvykfpg): Anthropic, 2026
-- [Introduction to Subagents](https://verify.skilljar.com/c/5vg4bmn6tgzi): Anthropic, 2026
-- [Introduction to Agent Skills](https://verify.skilljar.com/c/5pf2esfre5x5): Anthropic, 2026
-- [Claude Code in Action](https://verify.skilljar.com/c/32edzgdxwz7v): Anthropic, 2026
-
-**Entrepreneurship & engineering**
-- [LaunchX: Becoming an Entrepreneur](https://courses.edx.org/certificates/df76a185e0bd41acbefa38cb70efbef2): MIT (MITx)
-- Developing Secure Software: Lynda.com
-- [Introduction to C++](https://courses.edx.org/certificates/496f6d1704d8455c89c271d1f3506efd): Microsoft (edX)
-
-### Background
-
-- Computer Science at **Arizona State University**, minor in Business & Technological Entrepreneurship, Dean's List
-- Technical Director of the ASU **AI Club**, running AI workshops and mentoring students on ML projects
-- Research on big-data algorithms (funded by **Google & AWS**) and multi-robot systems
-- Winner of a **People's Choice award at an internal AI hackathon** at Salesforce
-
-### Find me
-
-🌐 [kartik-gupta.vercel.app](https://kartik-gupta.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/kgupta31)
+ASU Computer Science + Entrepreneurship minor · AI Club Technical Director · Google & AWS-funded research · AI hackathon winner at Salesforce
